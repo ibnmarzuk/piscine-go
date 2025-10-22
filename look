@@ -1,1 +1,6 @@
-find . -name "a*" -o -type -f "*z" -o -type -f "z*a!"
+#!/bin/bash
+find . \( \
+  -name 'a*' \
+  -o \( -type f -name '*z' \) \
+  -o \( -type f -name 'z*a!' \) \
+\)
