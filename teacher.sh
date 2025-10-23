@@ -1,9 +1,7 @@
-#!/usr/bin/env bash
+#! /bin/bash
 
- INTERVIEW=$(grep -h "SEE INTERVIEW" mystery/streets/* | grep -oE '[0-9]+')
-
-
+INTERVIEW=$(grep -h "SEE INTERVIEW" streets/* | grep -oE '[0-9]+')
 echo "$INTERVIEW"
-
-cat mystery/interviews/interview-"$INTERVIEWT"
+cat interviews/interview-"$INTERVIEW"
 echo "$MAIN_SUSPECT"
+echo  ""
